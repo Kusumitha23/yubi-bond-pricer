@@ -1,8 +1,9 @@
 # Problem 1 — High-Precision Bond Pricing Engine
-Candidate Name: Mannem Akshay  
-Institution & Roll Identifier: [college name] | [roll number]  
-GitHub Repository Link: [repository URL]  
-Target Commit Hash: 4605786dadeb9969c5fc674d63deb3c9d97cf791 (expanded in Git archives; use git rev-parse HEAD in a checkout)
+Candidate Name: Kusumitha.K
+Institution & Roll Identifier: VIT-AP UNIVERSITY | 23BCE8111
+GitHub Repository Link: https://github.com/Kusumitha23/yubi-bond-pricer
+Frozen Target Git Commit SHA: 2d824a93c945445edfaed87217387df3611de955
+
 
 ## 1. Problem definition
 Value a fixed-rate bullet bond at settlement from its contractual terms and a quoted market yield. Explain every remaining payment and quantify observed demand sensitivity when two comparable observations exist.
