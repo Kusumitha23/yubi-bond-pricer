@@ -1,0 +1,2 @@
+{"term":{"issue":"2025-01-01","maturity":"2027-01-01","face":"100","coupon":"0.05","frequency":1,"basis":"30E/360"},"market":{"settlement":"2025-01-01","yield":"0.05"},"demand":[["100","110"],["110","100"]]}
+{"term":{"issue":"2024-12-18","maturity":"2026-08-31","face":"1000","coupon":"0.06","frequency":2,"basis":"ACT/360","roll":"following","eom":true,"holidays":["2026-08-31"]},"market":{"settlement":"2026-02-28","yield":"-0.005"}}
